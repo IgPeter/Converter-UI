@@ -1,38 +1,171 @@
-.App {
-  text-align: center;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+    background: linear-gradient(135deg, #f4f7fc, #e9eef8);
+    min-height: 100vh;
+    color: #333;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+/* Header */
+
+.header {
+    background: #1d3557;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.15);
 }
 
-.App-link {
-  color: #61dafb;
+.header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.header p {
+    margin-top: 8px;
+    opacity: 0.9;
+    font-size: 0.95rem;
+}
+
+/* Main Content */
+
+.container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* Upload Card */
+
+.upload-card {
+    width: 100%;
+    max-width: 600px;
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+.upload-card h2 {
+    text-align: center;
+    color: #1d3557;
+    margin-bottom: 15px;
+}
+
+.upload-card p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* File Input */
+
+.file-input {
+    width: 100%;
+    border: 2px dashed #3a86ff;
+    border-radius: 15px;
+    padding: 35px;
+    background: #f8fbff;
+    cursor: pointer;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.file-input:hover {
+    background: #eef5ff;
+    border-color: #1d3557;
+}
+
+/* Selected File */
+
+.filename {
+    margin-top: 15px;
+    text-align: center;
+    color: #444;
+    font-weight: 500;
+}
+
+/* Button */
+
+.convert-btn {
+    width: 100%;
+    padding: 16px;
+    margin-top: 30px;
+    border: none;
+    border-radius: 12px;
+    background: #1d3557;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.convert-btn:hover {
+    background: #274c77;
+    transform: translateY(-2px);
+}
+
+.convert-btn:disabled {
+    background: #b5b5b5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Success Message */
+
+.success {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    background: #d4edda;
+    color: #155724;
+    text-align: center;
+}
+
+/* Error Message */
+
+.error {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    background: #f8d7da;
+    color: #721c24;
+    text-align: center;
+}
+
+/* Footer */
+
+.footer {
+    text-align: center;
+    padding: 15px;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .upload-card {
+        padding: 25px;
+    }
+
+    .header h1 {
+        font-size: 1.5rem;
+    }
 }
